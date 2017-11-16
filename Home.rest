@@ -1,11 +1,10 @@
 Welcome to the post_fastGEAR wiki!
 
-This script was written with help from Marttinen Pekka <pekka.marttinen@aalto.fi> and provides a python implementation of the scripts found here https://mostowylab.com/2017/02/26/fastgear/.
-
+This script was written with help from Marttinen Pekka and provides a python implementation of the scripts found here https://mostowylab.com/2017/02/26/fastgear/.
 
 post_fastGEAR.py -h
 
-make various plots from fastGEAR output
+Make various plots from fastGEAR output
 
 optional arguments:
   -h, --help  show this help message and exit
